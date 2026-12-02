@@ -1,0 +1,38 @@
+{
+  "brand": "饭点引力 / MEAL ORBIT",
+  "date": "2026-12-02",
+  "services": {
+    "8793": {
+      "public_assets_load": true,
+      "pictured_products": 9,
+      "private_apis_still_require_auth": true,
+      "renamed_shops": true,
+      "stock_mismatches": 0
+    },
+    "8795": {
+      "public_assets_load": true,
+      "pictured_products": 10,
+      "private_apis_still_require_auth": true,
+      "renamed_shops": true,
+      "stock_mismatches": 0
+    }
+  },
+  "paid_and_refunded_order_preserved": true,
+  "images_are_local_original_generated_demos": true,
+  "regression_tests": 57,
+  "github_upload": false,
+  "deepseek_requests": 0,
+  "alipay_platform_requests": 0,
+  "built_in_image_generation_calls": 9,
+  "browser_checks": {
+    "desktop_storefront": true,
+    "mobile_390px": true,
+    "no_horizontal_overflow": true,
+    "search": true,
+    "login_keeps_selection": true,
+    "cart_thumbnails": true,
+    "merchant_dashboard": true,
+    "merchant_product_and_bundle_images": true,
+    "checkout_submit": "blocked_by_automatic_approval_review_no_order_created"
+  }
+}

@@ -1,0 +1,117 @@
+--- a/yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/dal/mysql/storeorder/StoreOrderMapper.java
++++ b/yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/dal/mysql/storeorder/StoreOrderMapper.java
+@@ -27,6 +27,11 @@
+  */
+ @Mapper
+ public interface StoreOrderMapper extends BaseMapperX<StoreOrderDO> {
++
++    // Takeaway Lab: current row read inside the caller's cancellation transaction.
++    // Keep logical deletion and the existing tenant interceptor in effect.
++    @Select("SELECT * FROM yshop_store_order WHERE id = #{id} AND deleted = 0 FOR UPDATE")
++    StoreOrderDO selectActiveForCancellation(@Param("id") Long id);
+ 
+     default PageResult<StoreOrderDO> selectPage(StoreOrderPageReqVO reqVO) {
+         LambdaQueryWrapperX<StoreOrderDO> wrapper = new LambdaQueryWrapperX();
+--- a/yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/service/storeorder/AppStoreOrderServiceImpl.java
++++ b/yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/service/storeorder/AppStoreOrderServiceImpl.java
+@@ -877,7 +877,14 @@
+         if (ObjectUtil.isNull(order)) {
+             throw exception(STORE_ORDER_NOT_EXISTS);
+         }
+-        if (order.getPaid() != 0) {
++        // Takeaway Lab: serialize concurrent cancellation before any stock/coupon return.
++        // getOrderInfo may have observed an earlier snapshot; re-read the current row.
++        StoreOrderDO locked = storeOrderMapper.selectActiveForCancellation(order.getId());
++        if (locked == null || (uid != null && !Objects.equals(uid, locked.getUid()))) {
++            throw exception(STORE_ORDER_NOT_EXISTS);
++        }
++        order = StoreOrderConvert.INSTANCE.convert1(locked);
++        if (!Integer.valueOf(0).equals(order.getPaid())) {
+             throw exception(ORDER_NOT_CANCEL);
+         }
+ 
+@@ -886,7 +893,10 @@
+ 
+         this.regressionCoupon(order, 0);
+ 
+-        storeOrderMapper.deleteById(order.getId());
++        if (storeOrderMapper.deleteById(order.getId()) != 1) {
++            // Fail the same transaction instead of retaining stock/coupon changes.
++            throw exception(STORE_ORDER_NOT_EXISTS);
++        }
+     }
+ 
+ 
+--- /dev/null
++++ b/yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/test/java/co/yixiang/yshop/module/order/service/storeorder/TakeawayCancellationTest.java
+@@ -0,0 +1,70 @@
++package co.yixiang.yshop.module.order.service.storeorder;
++
++import co.yixiang.yshop.framework.common.exception.ServiceException;
++import co.yixiang.yshop.module.order.controller.app.order.vo.AppStoreOrderQueryVo;
++import co.yixiang.yshop.module.order.dal.dataobject.storeorder.StoreOrderDO;
++import co.yixiang.yshop.module.order.dal.dataobject.storeordercartinfo.StoreOrderCartInfoDO;
++import co.yixiang.yshop.module.order.dal.mysql.storeorder.StoreOrderMapper;
++import co.yixiang.yshop.module.order.service.storeordercartinfo.StoreOrderCartInfoService;
++import co.yixiang.yshop.module.product.service.storeproduct.AppStoreProductService;
++import com.baomidou.mybatisplus.core.conditions.Wrapper;
++import java.util.List;
++import org.junit.jupiter.api.BeforeEach;
++import org.junit.jupiter.api.Test;
++import org.springframework.test.util.ReflectionTestUtils;
++import static co.yixiang.yshop.module.order.enums.ErrorCodeConstants.*;
++import static org.junit.jupiter.api.Assertions.*;
++import static org.mockito.ArgumentMatchers.*;
++import static org.mockito.Mockito.*;
++
++/** Tests the actual modified upstream service, not a reimplemented cancellation. */
++class TakeawayCancellationTest {
++    AppStoreOrderServiceImpl service;
++    StoreOrderMapper orders;
++    StoreOrderCartInfoService items;
++    AppStoreProductService products;
++    StoreOrderDO current;
++
++    @BeforeEach void prepare(){
++        service=spy(new AppStoreOrderServiceImpl());orders=mock(StoreOrderMapper.class);
++        items=mock(StoreOrderCartInfoService.class);products=mock(AppStoreProductService.class);
++        ReflectionTestUtils.setField(service,"storeOrderMapper",orders);
++        ReflectionTestUtils.setField(service,"storeOrderCartInfoService",items);
++        ReflectionTestUtils.setField(service,"appStoreProductService",products);
++        var snapshot=new AppStoreOrderQueryVo();snapshot.setId(1L);snapshot.setUid(10L);snapshot.setPaid(0);
++        doReturn(snapshot).when(service).getOrderInfo("ORDER-1",10L);
++        current=StoreOrderDO.builder().id(1L).uid(10L).paid(0).status(0).couponId(0).build();
++        when(orders.selectActiveForCancellation(1L)).thenReturn(current);
++        when(orders.deleteById(1L)).thenReturn(1);
++        var item=new StoreOrderCartInfoDO();item.setNumber(2);item.setProductId(5L);item.setSpec("small|warm");
++        when(items.list(any(Wrapper.class))).thenReturn(List.of(item));
++    }
++    @Test void lockPrecedesStockReturnAndDeletion(){
++        service.cancelOrder("ORDER-1",10L);
++        var sequence=inOrder(orders,items,products);
++        sequence.verify(orders).selectActiveForCancellation(1L);
++        sequence.verify(items).list(any(Wrapper.class));
++        sequence.verify(products).incProductStock(2,5L,"small,warm",0L,null);
++        sequence.verify(orders).deleteById(1L);
++    }
++    @Test void currentPaidStateOverridesEarlierUnpaidSnapshot(){
++        current.setPaid(1);
++        assertEquals(ORDER_NOT_CANCEL.getCode(),assertThrows(ServiceException.class,()->service.cancelOrder("ORDER-1",10L)).getCode());
++        verifyNoInteractions(items,products);verify(orders,never()).deleteById(anyLong());
++    }
++    @Test void concurrentlyDeletedOrderDoesNotReturnStockAgain(){
++        when(orders.selectActiveForCancellation(1L)).thenReturn(null);
++        assertEquals(STORE_ORDER_NOT_EXISTS.getCode(),assertThrows(ServiceException.class,()->service.cancelOrder("ORDER-1",10L)).getCode());
++        verifyNoInteractions(items,products);
++    }
++    @Test void ownerIsRecheckedOnCurrentLockedRow(){
++        current.setUid(11L);
++        assertEquals(STORE_ORDER_NOT_EXISTS.getCode(),assertThrows(ServiceException.class,()->service.cancelOrder("ORDER-1",10L)).getCode());
++        verifyNoInteractions(items,products);
++    }
++    @Test void failedDeletionRaisesToRollBackTransaction(){
++        when(orders.deleteById(1L)).thenReturn(0);
++        assertEquals(STORE_ORDER_NOT_EXISTS.getCode(),assertThrows(ServiceException.class,()->service.cancelOrder("ORDER-1",10L)).getCode());
++        verify(products,times(1)).incProductStock(2,5L,"small,warm",0L,null);
++    }
++}

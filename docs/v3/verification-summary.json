@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-02",
+  "version": "0.3.0",
+  "test_suites": {
+    "OrderServiceTest": {
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "CommerceTest": {
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "NoticeSocketTest": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "NoticeAuthorizationTest": {
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "SandboxPaymentsTest": {
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "AlipayGatewayContractTest": {
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "AlipaySignatureTransportTest": {
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "MySqlCommerceIT": {
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "RabbitMqIT": {
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "h2_and_network_tests": 57,
+  "mysql_tests": 16,
+  "mysql_repeated_business_cases": 15,
+  "real_rabbitmq_tests": 6,
+  "default_includes_offline_sandbox_fixtures": true,
+  "cache_server": "Microsoft Garnet v2.2.14 (Redis protocol compatible)",
+  "database_server": "MySQL Community 8.4.13.1",
+  "live_checks": {
+    "running_v3": true,
+    "public_pages_and_assets": true,
+    "actual_mysql_and_cache": true,
+    "real_rabbitmq_mode": true,
+    "stock_ledger_matches": true,
+    "browser_order_survived_restart": true,
+    "xlsx_http_download_and_formulas": true
+  },
+  "runtime": {
+    "payment": "simulation_only",
+    "jobs": {
+      "delivery_completion_rule": "local_demo_after_2_hours",
+      "runs": 0,
+      "last_error": "",
+      "enabled": true,
+      "auto_completed": 0,
+      "expired": 0
+    },
+    "cache": {
+      "enabled": true,
+      "hits": 1,
+      "checkout_source": "database",
+      "failures": 0,
+      "misses": 1
+    },
+    "agent_dependency": false,
+    "database": "MySQL"
+  },
+  "prior_upstream_evidence": {
+    "cancellation_mockito_tests": 5,
+    "compile_modules": 38,
+    "not_rerun_this_iteration": true
+  },
+  "payment_and_refund": "simulation_only",
+  "sandbox_platform_acceptance": true,
+  "sandbox_acceptance_scope": {
+    "kind": "recorded_separate_runtime_acceptance",
+    "report": "docs/external/alipay-platform-acceptance.json",
+    "database": "H2 file",
+    "order_id": "ORD-2fc460c1af9042d3",
+    "date": "2026-12-02"
+  },
+  "outbox_consumer": "rabbitmq",
+  "github_upload": false,
+  "paid_model_requests": 0
+}

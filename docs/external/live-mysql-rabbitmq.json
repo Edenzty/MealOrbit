@@ -1,0 +1,67 @@
+{
+  "integration": {
+    "integration_revision": "external-v1",
+    "messaging": "rabbitmq",
+    "payment": {
+      "confirmation": "signed_provider_query_only_no_browser_trust",
+      "gateway": "https://openapi-sandbox.dl.alipaydev.com/gateway.do",
+      "mode": "simulation_only",
+      "sandbox_configured": false,
+      "live_sandbox_acceptance": "requires_user_sandbox_credentials"
+    }
+  },
+  "order": {
+    "order_id": "ORD-7e28da8381144c18",
+    "total_cents": 2800,
+    "version": 1,
+    "replayed": false
+  },
+  "outbox": [
+    {
+      "id": "OUT-ead50c886c0a4ce9",
+      "event_id": "EV-405b91907e834d61",
+      "payload": "{\"details\":{\"total_cents\":2800,\"mode\":\"synthetic_demo\"},\"event_id\":\"EV-405b91907e834d61\",\"kind\":\"CREATED\",\"order_id\":\"ORD-7e28da8381144c18\"}",
+      "status": "SENT",
+      "attempts": 1
+    }
+  ],
+  "consumer_notifications": [
+    {
+      "event_id": "EV-405b91907e834d61",
+      "order_id": "ORD-7e28da8381144c18",
+      "shop_id": 1,
+      "kind": "CREATED",
+      "created_at": "2026-12-01T08:21:16Z"
+    }
+  ],
+  "runtime": {
+    "database": "MySQL",
+    "payment": "simulation_only",
+    "jobs": {
+      "expired": 0,
+      "delivery_completion_rule": "local_demo_after_2_hours",
+      "runs": 3,
+      "last_error": "",
+      "enabled": true,
+      "auto_completed": 0
+    },
+    "cache": {
+      "failures": 0,
+      "misses": 1,
+      "enabled": true,
+      "hits": 1,
+      "checkout_source": "database"
+    },
+    "agent_dependency": false
+  },
+  "checks": {
+    "actual_mysql": true,
+    "actual_rabbitmq_consumer_projection": true,
+    "one_notification": true,
+    "publisher_confirmed": true,
+    "stock_ledger_matches": true,
+    "integration_assets_http": true
+  },
+  "alipay_platform_calls": 0,
+  "deepseek_model_calls": 0
+}

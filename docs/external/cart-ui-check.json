@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02T13:11:34.457440+08:00",
+  "scope": "customer cart and local checkout UI; no payment transaction performed",
+  "javascript_syntax": "passed",
+  "package_build": "passed (Java tests not rerun for this static-only change)",
+  "browser_checks": {
+    "ordinary_dish_checkout": true,
+    "login_preserves_first_bundle_selection": true,
+    "bundle_checkout": true,
+    "empty_cart_reason": true,
+    "south_shop_minimum_shortfall_400_cents": true,
+    "test_orders_cancelled": true
+  },
+  "test_orders": {
+    "ORD-894b5eedc61945fb": {
+      "amount_cents": 2800,
+      "status": "CANCELLED"
+    },
+    "ORD-e1418b8b66144d16": {
+      "amount_cents": 3200,
+      "status": "CANCELLED"
+    }
+  },
+  "services": {
+    "8793": {
+      "payment_mode": "simulation_only",
+      "new_customer_assets": true,
+      "stock_mismatches": 0
+    },
+    "8795": {
+      "payment_mode": "alipay-sandbox",
+      "new_customer_assets": true,
+      "stock_mismatches": 0
+    }
+  },
+  "github_upload": false
+}

@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-01",
+  "method": "Known-source scan only: exact identifiers/operators, string literals replaced; 60-token windows; not full internet detection",
+  "comparison": {
+    "application_files": 16,
+    "reference_files": 1582,
+    "application_tokens": 21301,
+    "normalized_spans": [],
+    "token_window": 60,
+    "reference_root": "D:\\personal development\\takeaway-lab\\upstream\\yshop-drink"
+  },
+  "limits": [
+    "Does not prove global originality or human authorship",
+    "Common algorithms and SDK features remain upstream/prior art",
+    "AI-assisted application changes must not be represented as independent research novelty"
+  ],
+  "pinned_upstream_patch_checks": [
+    {
+      "path": "yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/dal/mysql/storeorder/StoreOrderMapper.java",
+      "pinned_original_matches": true,
+      "current_patch_matches": true
+    },
+    {
+      "path": "yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/service/storeorder/AppStoreOrderServiceImpl.java",
+      "pinned_original_matches": true,
+      "current_patch_matches": true
+    },
+    {
+      "path": "yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/test/java/co/yixiang/yshop/module/order/service/storeorder/TakeawayCancellationTest.java",
+      "pinned_original_matches": true,
+      "current_patch_matches": true
+    }
+  ]
+}

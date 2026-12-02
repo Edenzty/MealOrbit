@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-02",
+  "environment": "fresh H2 memory-only; port 8796; discarded after run",
+  "persistent_user_database_touched": false,
+  "payment_mode": "simulation_only",
+  "messaging_mode": "local_simulation",
+  "paid_model_requests": 0,
+  "checks": [
+    {
+      "case": "anonymous_private_api_denied",
+      "passed": true
+    },
+    {
+      "case": "rebranded_catalog_and_bundle_components",
+      "passed": true
+    },
+    {
+      "case": "committed_timeout_same_key_one_reservation_and_empty_cart",
+      "passed": true
+    },
+    {
+      "case": "customer_and_shop_isolation",
+      "passed": true
+    },
+    {
+      "case": "simulated_payment_idempotence",
+      "passed": true
+    },
+    {
+      "case": "paid_accept_dispatch_receive_complete",
+      "passed": true
+    },
+    {
+      "case": "unpaid_cancel_restores_stock_once",
+      "passed": true
+    },
+    {
+      "case": "paid_reject_simulated_refund_and_restore_once",
+      "passed": true
+    },
+    {
+      "case": "inventory_ledger_reconciles",
+      "passed": true
+    },
+    {
+      "case": "exactly_three_isolated_orders_after_all_retries",
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "limits": "HTTP release smoke; does not replace real Alipay/RabbitMQ acceptance or production load testing."
+}

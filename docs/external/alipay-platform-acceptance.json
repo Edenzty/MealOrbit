@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-02",
+  "environment": "Alipay sandbox virtual balance only",
+  "order_id": "ORD-2fc460c1af9042d3",
+  "amount_cents": 3200,
+  "payment_confirmation": "Official SDK signed provider query, exact order and amount validation",
+  "refund_confirmation": "Official SDK signed provider refund response, exact order and amount validation",
+  "order_status": "REJECTED",
+  "payment_confirmed_events": 1,
+  "refund_confirmed_events": 1,
+  "refund_records": 1,
+  "refund_amount_cents": 3200,
+  "repeated_payment_query_replayed": true,
+  "repeated_refund_replayed": true,
+  "stock_ledger": {
+    "N01": [
+      {
+        "delta": -1,
+        "reason": "ORDER_RESERVED"
+      },
+      {
+        "delta": 1,
+        "reason": "SANDBOX_REFUNDED"
+      }
+    ],
+    "N03": [
+      {
+        "delta": -1,
+        "reason": "ORDER_RESERVED"
+      },
+      {
+        "delta": 1,
+        "reason": "SANDBOX_REFUNDED"
+      }
+    ]
+  },
+  "stock_mismatches": 0,
+  "rabbitmq_notifications": [
+    "REFUND_SANDBOX_CONFIRMED",
+    "PAYMENT_SANDBOX_CONFIRMED",
+    "CREATED"
+  ],
+  "rabbitmq_pending_outbox": 1,
+  "sandbox_runtime_database": "H2 file",
+  "main_mysql_demo_separate": true,
+  "production_payment_accepted": false,
+  "gateway_response_verified": true,
+  "browser_success_parameter_not_trusted": true,
+  "github_upload": false,
+  "order_outbox": [
+    {
+      "kind": "REFUND_SANDBOX_CONFIRMED",
+      "status": "SENT",
+      "attempts": 1
+    },
+    {
+      "kind": "PAYMENT_SANDBOX_CONFIRMED",
+      "status": "SENT",
+      "attempts": 1
+    },
+    {
+      "kind": "CREATED",
+      "status": "SENT",
+      "attempts": 1
+    }
+  ],
+  "order_pending_outbox": 0,
+  "shop_pending_outbox_at_followup": 0
+}

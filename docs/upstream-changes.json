@@ -1,0 +1,24 @@
+{
+  "upstream": "https://github.com/guchengwuyue/yshop-drink",
+  "commit": "2e9455a7975e2db0c9792b74590425b9b02d3416",
+  "changes": [
+    {
+      "path": "yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/dal/mysql/storeorder/StoreOrderMapper.java",
+      "original_sha256": "1dd85069c60979b7a71537fddad54a117c2c9962a0036a919f63689eb9f023af",
+      "patched_sha256": "e2e8d275c9ab88ce6e7e5c42716a0b111a793928a566feea10312a19f45931f0"
+    },
+    {
+      "path": "yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/main/java/co/yixiang/yshop/module/order/service/storeorder/AppStoreOrderServiceImpl.java",
+      "original_sha256": "c6d04ab3daf7b6e6c3ca63225f0ea7dd80efb7a96f804f44d380b851ec93be57",
+      "patched_sha256": "6169e8b8727d4fc7c684380944d4c6d118ef4ca03906e2aad33f9c33f3ee06e5"
+    },
+    {
+      "path": "yshop-drink-boot3/yshop-module-mall/yshop-module-order-biz/src/test/java/co/yixiang/yshop/module/order/service/storeorder/TakeawayCancellationTest.java",
+      "original_sha256": null,
+      "patched_sha256": "5805322ba2a647a24fdec1a70580758da1cd88ab0c907bcaca367872ae520033"
+    }
+  ],
+  "upstream_compile_modules": 38,
+  "targeted_tests": 5,
+  "live_mysql_redis": "not_run"
+}

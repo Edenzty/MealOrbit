@@ -1,0 +1,182 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< lab.takeaway:order-service >---------------------
+[INFO] Building order-service 0.3.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ order-service ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 15 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ order-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 23 source files with javac [debug parameters release 17] to target\classes
+[INFO] /D:/personal development/takeaway-lab/order-service/src/main/java/lab/takeaway/CatalogService.java: Some input files use unchecked or unsafe operations.
+[INFO] /D:/personal development/takeaway-lab/order-service/src/main/java/lab/takeaway/CatalogService.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ order-service ---
+[INFO] skip non existing resourceDirectory D:\personal development\takeaway-lab\order-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ order-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 9 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] /D:/personal development/takeaway-lab/order-service/src/test/java/lab/takeaway/CommerceTest.java: Some input files use unchecked or unsafe operations.
+[INFO] /D:/personal development/takeaway-lab/order-service/src/test/java/lab/takeaway/CommerceTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ order-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running lab.takeaway.AlipayGatewayContractTest
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.218 s -- in lab.takeaway.AlipayGatewayContractTest
+[INFO] Running lab.takeaway.AlipaySignatureTransportTest
+16:14:21.189 [main] INFO sdk.biz.info -- Summary^_^10000^_^null^_^ProtocalMustParams:charset=UTF-8&method=alipay.trade.query&sign=K1yOc13Rwlz9EIZhpGSjGIecywdNi9xEiWfVkGcW4zYe+5HbbtQQ69sSvMtY2m9/O+0s0xiUkRa9KAEVDiokpLpgJfxCwYa+otLCT8hgVibd7ksKFdlfJkYnI79t5dV9+CNMdO2eP29wiP2CC9x8OD6w+wzZ6fiCLarmtVPA1jR6XJO3VMhtIaN319Q1AgibqX1Xv/CCgf8CyfncVwWxEFGROCI9aOu37Ls+ob3CNE7aK2hZnxwAUQZMVn9TKpGI/eiiSdEQv3KR0enBmyN76TTRxiH3y5PQbXcDbjsKqsCWoIOXIrmaV8Sv2EPzkQtFMnoR3UB+U2+Fk1V5U+uL+A==&version=1.0&app_id=2026120100000001&sign_type=RSA2&timestamp=2026-12-01 16:14:20^_^ProtocalOptParams:alipay_sdk=alipay-sdk-java-4.40.1097.ALL&format=json^_^ApplicationParams:biz_content={"out_trade_no":"ORD-signed-fixture"}^_^74ms,62ms,51ms^_^trace_id:null
+16:14:21.450 [main] ERROR sdk.biz.err -- 2026-12-01 16:14:21^_^{"alipay_trade_query_response":{"code":"10000","msg":"Success","out_trade_no":"ORD-signed-fixture","trade_no":"sandbox-trade-12345","trade_status":"TRADE_SUCCESS","total_amount":"99.99"},"sign":"vf+LGh8BGAQdfsARC4DmSHTm/OLuM3hJQwPMbmH8WpZgnIs0iWGWttO5rVi87yEFHEKRiOh47uP8vgBcL8UrPOiFrUIFr4+Yv0wPfN91z5X+AE5gAU8Q/6WFFYAxnI/OJ2y9rkKzNoxlJnsEUryggbzWBt96gz8Cm6GRLkt2t0FKRwU5hJId5ISgHjWIxMHyySHkM7e5MdyteEyTvjNwgQJpvH579Guueha2PSDm0wWBmlw168zH7BrcOalB3cwme7M9iusBJl0/ux5DIXjy28q1A108EJ8a/TOTgJOdFY9jLK8NdSZGT8CO0g6omIuqlH488CNZE3cWws/+swZiWQ=="}^_^4ms,4ms,nullms^_^trace_id:null
+Synthetic loopback fixture SDK rejection: com.alipay.api.AlipayApiException: sign check fail: check Sign and Data Fail!
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.254 s -- in lab.takeaway.AlipaySignatureTransportTest
+[INFO] Running lab.takeaway.CommerceTest
+16:14:21.727 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [lab.takeaway.CommerceTest]: CommerceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:14:22.024 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration lab.takeaway.TakeawayApplication for test class lab.takeaway.CommerceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.3.13)
+
+2026-12-01T16:14:22.881+08:00  INFO 65464 --- [           main] lab.takeaway.CommerceTest                : Starting CommerceTest using Java 17.0.21.1 with PID 65464 (started by 21129 in D:\personal development\takeaway-lab\order-service)
+2026-12-01T16:14:22.885+08:00  INFO 65464 --- [           main] lab.takeaway.CommerceTest                : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T16:14:24.589+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01T16:14:24.596+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01T16:14:24.675+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 37 ms. Found 0 Redis repository interfaces.
+2026-12-01T16:14:26.624+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-01T16:14:27.097+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:commerce-test-v3 user=SA
+2026-12-01T16:14:27.100+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-01T16:14:27.850+08:00  INFO 65464 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-12-01T16:14:28.147+08:00  INFO 65464 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-01T16:14:30.317+08:00  INFO 65464 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-01T16:14:30.318+08:00  INFO 65464 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-01T16:14:30.319+08:00  INFO 65464 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-01T16:14:30.365+08:00  INFO 65464 --- [           main] lab.takeaway.CommerceTest                : Started CommerceTest in 8.052 seconds (process running for 12.873)
+2026-12-01T16:14:32.549+08:00  WARN 65464 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unrecognized field "customerId" (class lab.takeaway.CommerceController$Cart), not marked as ignorable]
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 15.13 s -- in lab.takeaway.CommerceTest
+[INFO] Running lab.takeaway.NoticeAuthorizationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.613 s -- in lab.takeaway.NoticeAuthorizationTest
+[INFO] Running lab.takeaway.NoticeSocketTest
+2026-12-01T16:14:37.380+08:00  INFO 65464 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [lab.takeaway.NoticeSocketTest]: NoticeSocketTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-01T16:14:37.389+08:00  INFO 65464 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration lab.takeaway.TakeawayApplication for test class lab.takeaway.NoticeSocketTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.3.13)
+
+2026-12-01T16:14:37.583+08:00  INFO 65464 --- [           main] lab.takeaway.NoticeSocketTest            : Starting NoticeSocketTest using Java 17.0.21.1 with PID 65464 (started by 21129 in D:\personal development\takeaway-lab\order-service)
+2026-12-01T16:14:37.584+08:00  INFO 65464 --- [           main] lab.takeaway.NoticeSocketTest            : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T16:14:38.014+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01T16:14:38.014+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01T16:14:38.028+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-12-01T16:14:38.518+08:00  INFO 65464 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-01T16:14:38.556+08:00  INFO 65464 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-01T16:14:38.557+08:00  INFO 65464 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.42]
+2026-12-01T16:14:38.815+08:00  INFO 65464 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-01T16:14:38.816+08:00  INFO 65464 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1221 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+2026-12-01T16:14:39.195+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-01T16:14:39.200+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:socket-v3 user=SA
+2026-12-01T16:14:39.201+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-01T16:14:39.410+08:00  INFO 65464 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-12-01T16:14:39.427+08:00  INFO 65464 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-01T16:14:40.278+08:00  INFO 65464 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 1496 (http) with context path '/'
+2026-12-01T16:14:40.309+08:00  INFO 65464 --- [           main] lab.takeaway.NoticeSocketTest            : Started NoticeSocketTest in 2.829 seconds (process running for 22.817)
+2026-12-01T16:14:40.558+08:00  INFO 65464 --- [1-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-01T16:14:40.559+08:00  INFO 65464 --- [1-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-01T16:14:40.560+08:00  INFO 65464 --- [1-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.379 s -- in lab.takeaway.NoticeSocketTest
+[INFO] Running lab.takeaway.OrderServiceTest
+2026-12-01T16:14:41.755+08:00  INFO 65464 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [lab.takeaway.OrderServiceTest]: OrderServiceTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-01T16:14:41.763+08:00  INFO 65464 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration lab.takeaway.TakeawayApplication for test class lab.takeaway.OrderServiceTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.3.13)
+
+2026-12-01T16:14:41.789+08:00  INFO 65464 --- [           main] lab.takeaway.OrderServiceTest            : Starting OrderServiceTest using Java 17.0.21.1 with PID 65464 (started by 21129 in D:\personal development\takeaway-lab\order-service)
+2026-12-01T16:14:41.789+08:00  INFO 65464 --- [           main] lab.takeaway.OrderServiceTest            : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T16:14:42.063+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01T16:14:42.064+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01T16:14:42.075+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 10 ms. Found 0 Redis repository interfaces.
+2026-12-01T16:14:42.220+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-12-01T16:14:42.223+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:orders-test-v3 user=SA
+2026-12-01T16:14:42.225+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-12-01T16:14:42.409+08:00  INFO 65464 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-12-01T16:14:42.424+08:00  INFO 65464 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-01T16:14:42.658+08:00  INFO 65464 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-01T16:14:42.658+08:00  INFO 65464 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-01T16:14:42.659+08:00  INFO 65464 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-01T16:14:42.668+08:00  INFO 65464 --- [           main] lab.takeaway.OrderServiceTest            : Started OrderServiceTest in 0.9 seconds (process running for 25.176)
+2026-12-01T16:14:43.584+08:00  WARN 65464 --- [           main] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Unrecognized field "price" (class lab.takeaway.OrderController$Checkout), not marked as ignorable]
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.069 s -- in lab.takeaway.OrderServiceTest
+[INFO] Running lab.takeaway.SandboxPaymentsTest
+2026-12-01T16:14:43.831+08:00  INFO 65464 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [lab.takeaway.SandboxPaymentsTest]: SandboxPaymentsTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-01T16:14:43.841+08:00  INFO 65464 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration lab.takeaway.TakeawayApplication for test class lab.takeaway.SandboxPaymentsTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.3.13)
+
+2026-12-01T16:14:43.884+08:00  INFO 65464 --- [           main] lab.takeaway.SandboxPaymentsTest         : Starting SandboxPaymentsTest using Java 17.0.21.1 with PID 65464 (started by 21129 in D:\personal development\takeaway-lab\order-service)
+2026-12-01T16:14:43.884+08:00  INFO 65464 --- [           main] lab.takeaway.SandboxPaymentsTest         : No active profile set, falling back to 1 default profile: "default"
+2026-12-01T16:14:44.225+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-12-01T16:14:44.225+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-01T16:14:44.242+08:00  INFO 65464 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2026-12-01T16:14:44.523+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-12-01T16:14:44.526+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection conn30: url=jdbc:h2:mem:payment-acceptance user=SA
+2026-12-01T16:14:44.527+08:00  INFO 65464 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-12-01T16:14:44.728+08:00  INFO 65464 --- [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-12-01T16:14:44.738+08:00  INFO 65464 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page: class path resource [static/index.html]
+2026-12-01T16:14:44.999+08:00  INFO 65464 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-01T16:14:45.000+08:00  INFO 65464 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-01T16:14:45.001+08:00  INFO 65464 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-12-01T16:14:45.016+08:00  INFO 65464 --- [           main] lab.takeaway.SandboxPaymentsTest         : Started SandboxPaymentsTest in 1.17 seconds (process running for 27.524)
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.106 s -- in lab.takeaway.SandboxPaymentsTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 55, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ order-service ---
+[INFO] Building jar: D:\personal development\takeaway-lab\order-service\target\order-service-0.3.0.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.13:repackage (repackage) @ order-service ---
+[INFO] Replacing main artifact D:\personal development\takeaway-lab\order-service\target\order-service-0.3.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to D:\personal development\takeaway-lab\order-service\target\order-service-0.3.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  43.875 s
+[INFO] Finished at: 2026-12-01T16:14:48+08:00
+[INFO] ------------------------------------------------------------------------

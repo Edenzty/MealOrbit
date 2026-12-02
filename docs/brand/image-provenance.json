@@ -1,0 +1,105 @@
+{
+  "brand": "饭点引力 / MEAL ORBIT",
+  "date": "2026-12-02",
+  "assets": [
+    {
+      "id": "N01",
+      "file": "assets/food/tomato-beef-rice.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2395412,
+      "sha256": "dfd0c629a74caae87e8f6fdb3d9ac2d23312ec91b6a1d6a0ecfffd48a0716494",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: Chinese takeaway menu product photograph for a local demo food ordering app named 饭点引力 (do not put any text in image). Create ONE square photorealistic editorial food photograph of 番茄牛肉饭: a generous white ceramic bowl with glossy tomato-braised beef chunks and visible red tomato pieces, white steamed rice, a few broccoli florets, finely sliced spring onion. Warm ivory tabletop, soft afternoon side lighting, gentle shadows, natural appetizing textures, three-quarter overhead camera angle, entire bowl comfortably inside frame with 12% margin, restrained styling, no hands, no cutlery covering food, no logos, no text, no watermark. Distinct red tomato beef sauce, not curry or pork. Professional consistent food catalog image, 1024 square.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "N02",
+      "file": "assets/food/mushroom-chicken-rice.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2540189,
+      "sha256": "9e1e328172439e5999a08ecc0bbdb8b040ca11d8b5daee7af0165554e4649234",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. A white ceramic bowl of 菌菇鸡肉饭: tender golden chicken pieces with shiitake and button mushrooms in a light brown savory sauce, white steamed rice, broccoli, a few green onion slices. Three-quarter overhead angle. Clearly visible mushrooms and chicken.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "N03",
+      "file": "assets/food/lemon-black-tea.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2231149,
+      "sha256": "589b24f12ac760752de408169fef7b8cc9800e359213defeda6005fbb434daac",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. One tall clear drinking glass of iced lemon black tea, amber tea, crisp clear ice cubes, two visible fresh lemon slices, subtle condensation on glass, a spare lemon wedge on the side. Warm cream background and very subtle green leaf. Three-quarter view, whole glass with generous top margin.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "N04",
+      "file": "assets/food/crispy-chicken-bites.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2557403,
+      "sha256": "19cf8d79b06e3a3f206175bf9fe39292ff0d5cf386e602b215b99a8d46490f3c",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. A small off-white ceramic plate filled with 8 to 10 irregular golden crunchy boneless fried chicken bites, a tiny white dipping dish with red tomato sauce placed alongside, subtle parsley. Three-quarter overhead view. Clearly bite sized crispy chicken, no rice, not large fried chicken legs.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "N05",
+      "file": "assets/food/black-pepper-chicken-rice.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2583837,
+      "sha256": "e6d925b3c3bd5e5f9771376c4c3de42e7dbfd8dbe6b79f8f4ca44e742f32f01c",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. A white ceramic bowl with sliced roasted boneless chicken thigh glazed in dark black pepper sauce, coarse black pepper specks, steamed white rice, broccoli and carrot. Shiny browned sliced chicken thigh distinctly visible, appetizing natural roasted texture. Three-quarter overhead angle.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "S01",
+      "file": "assets/food/signature-braised-rice.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2780772,
+      "sha256": "e7504738acb079611e74cf5e3ad8f935d9e9cec2e59d7a49e5ebb8470b309620",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. Chinese signature braised chicken rice in an off-white shallow ceramic bowl, warm glazed chicken pieces with sliced shiitake mushrooms, white rice, bright pak choi and a halved soft egg. A generous complete everyday lunch bowl. Three-quarter overhead view.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "B01",
+      "file": "assets/food/beef-tea-combo.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2336582,
+      "sha256": "d2b2276e03dbbc77755c8bbc76ccfc7ea050b6d620a72c93e5ee9875bf4d8b64",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. Chinese lunch set with EXACTLY two items: a white ceramic bowl of tomato braised beef and white rice with broccoli, and alongside a tall clear glass of amber iced lemon black tea with visible lemon slice. Both items fit fully inside the image, attractive three-quarter overhead composition, understated warm ivory tabletop. No extra food or dessert.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "B02",
+      "file": "assets/food/chicken-bites-combo.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 2435140,
+      "sha256": "b98eb969d258ae790c98fe11f694ac2562018e231ec30eabd8e428c5793d055d",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Square image. Chinese lunch set with EXACTLY two items: a white ceramic bowl of savory mushroom chicken over white rice and broccoli, and beside it a small white plate of golden crispy bite-sized chicken nuggets. Both dishes fit fully inside frame. Three-quarter overhead composition, ivory tabletop. No drink and no extra side dishes.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    },
+    {
+      "id": "hero",
+      "file": "assets/food/meal-orbit-hero.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2604161,
+      "sha256": "655e2d4233709ea580440ac565b0aa29e061d6d87cee8d5375b8a807b4c6a5a7",
+      "method": "built-in image_gen",
+      "prompt": "Use case: product-mockup. Asset type: original food catalog photograph for a Chinese takeaway demo named 饭点引力. Single photorealistic image, no text, no logos, no watermark, no hands. Warm ivory tabletop, soft natural side lighting, appetizing realistic food textures, restrained styling, ceramic white dishes, coherent premium editorial food photography, entire main food comfortably inside frame. Wide landscape 3:2 composition for a food delivery website hero. Editorial overhead flat lay on a warm apricot/ivory table: a beautiful white bowl of tomato-braised beef rice with broccoli at center right, a tall glass of iced lemon tea at top right, and small golden fried chicken bites on a side plate bottom right. A cream linen napkin and a few loose green leaves. Leave the left third of the image as uncluttered warm cream tabletop, hero copy will be placed by HTML outside photo. Natural side light, warm lunchtime feeling, premium and welcoming, no text.",
+      "meaning": "Original generated demonstration imagery, not photographs of real restaurant goods"
+    }
+  ]
+}

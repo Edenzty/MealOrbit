@@ -1,0 +1,8 @@
+:root{--green:#c94e25;--ink:#342b24;--line:#eadbca}
+body{font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif;background:#fff9f2;color:#342b24}
+header{background:#f9e8d4;border-bottom:1px solid #ebd1b3;color:#4d3523;border-radius:16px;padding:28px;margin-top:20px}
+header h1{font-size:30px;letter-spacing:-.8px}main{max-width:1180px;margin:26px auto;padding:0 24px}
+section,.panel{border:1px solid #eadbca;border-radius:14px;background:#fff;padding:24px;box-shadow:0 5px 20px #57371506}
+button{background:#c94e25;color:#fff;border:1px solid #c94e25;border-radius:8px;padding:10px 16px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}button:hover{background:#ac3f1a}button.ghost{background:#fff6ea;color:#93512d;border-color:#e5c8aa}
+input,select{border:1px solid #e4d2bd;border-radius:8px;background:#fffcf7;color:#453427;font-size:14px;padding:10px 12px}a{color:#ab4e29}pre{background:#fff8ee;border-radius:10px;padding:17px;color:#665243;font-size:13px}footer{color:#8c725b;font-size:12px;padding:24px}h2{font-size:20px}
+@media(max-width:700px){main{padding:0 16px}header{padding:22px}header h1{font-size:26px}section,.panel{padding:18px}.grid{grid-template-columns:1fr}}

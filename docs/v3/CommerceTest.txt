@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: lab.takeaway.CommerceTest
+-------------------------------------------------------------------------------
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 7.483 s -- in lab.takeaway.CommerceTest
