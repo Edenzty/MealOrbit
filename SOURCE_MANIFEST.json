@@ -2,7 +2,7 @@
   ".gitignore": "0c2aad782d1edd12f334b0ee27d8948213763fdf50773236b1bfb120e6b4a617",
   "build.cmd": "2e31f4c4db08ddf7111fe352d238e4b892445f25ebdb3f22c712b6ed171a458b",
   "docs/ACCEPTANCE.md": "7be401cf5c158e13569a82dc7ff8c16b94a2628b05defc7d7632c699e64c4b43",
-  "docs/AUDIT_20261201.md": "bc11d514080a9b9d98930bce57293f090c6690febd1561fd1aff1da73b4a2bcb",
+  "docs/AUDIT_20261201.md": "09acfbf7c32c1261bbcf2b27ba023a063646ea465b5201175c5ccd70aebefe14",
   "docs/brand/image-provenance.json": "4514537b3afc4bdca6a6207b2e656617b2187bf963c74ce0b632c3a98249c565",
   "docs/brand/REBRAND.md": "cf87844df0c6ca981248eb5cc7ecf32956a85d5e6846365edf5b1abd39729fd5",
   "docs/brand/verification.json": "cc40e337a4da31cef57f8bc0c37634d858fc9d856fce625787105ad8f4059a42",
@@ -30,8 +30,8 @@
   "docs/external/SANDBOX_SCAN_HELP.md": "4d8e4af5d0fa3ca4f045e952b1e9dd99973377acd0eefea34cbab3fa530b9400",
   "docs/external/verification-summary.json": "3d4daf4b957a51ed2bd4f907c4ba9dec027fa54dd3d5c83ff685008a7b82342c",
   "docs/EXTERNAL_ACCEPTANCE.md": "a164fd65ca24eb61af1ab7647a0d399a51b74c0fe0395d7db4605730008fea06",
-  "docs/FEATURE_MATRIX.md": "c441dfd10a598bea1e4a1927e606218742580730f75dfdca0cf7da2455290f74",
-  "docs/PROJECT_MAP.md": "cb60185e62ccd59186c174e99c37525606fa35b66844a670d5e4663b0ca6d9fe",
+  "docs/FEATURE_MATRIX.md": "a540f3d4cf06705e2670d7013126d3eda8a175fb252d4d5b60d0d7d41fed393d",
+  "docs/PROJECT_MAP.md": "4867476da9de54978fca20f9052eeb0d8213edf1d8dda22b804da31a0aefd680",
   "docs/release/publish-smoke.json": "5d70a8ba2d9a4af1298443effdd2c1b618e665be1c53f34450694c10c2e9fc69",
   "docs/release/RELEASE_CHECK.md": "0ac078a40222e6a1f8d9cd590cd8e3938356fe56c5b9a7f31c1a687fcc86a05d",
   "docs/upstream-changes.json": "ad2144cb5fb1749c9a12a45cd62a64b3740f76c2521e96d2eac858935d10ffe6",
@@ -120,7 +120,7 @@
   "order-service/src/test/java/lab/takeaway/RabbitMqIT.java": "3a59f618206b50e643e17d1168abbef38c9a4a25ac3d236612ffff0fd7d5d3f1",
   "order-service/src/test/java/lab/takeaway/SandboxPaymentsTest.java": "ff71802bb1a4388e3a2df09ec7494e5dfec7eaf3381dc00ea3e2f3871da9c8cb",
   "patches/yshop-cancellation.patch": "b722aca64482488de6e3c0c2212f2241386f352b10fa6f798d951868ca7aaed4",
-  "README.md": "323f4771bdd3d70fc43cc2c47f3af9831d10f1be527c7f9d791cb57e0ec2a59b",
+  "README.md": "383591b434fa2d6eee08b9357f98eea0a58eb125618729f150b92c8b1deb2d5c",
   "scripts/accept-sandbox.py": "28f310bf1ef3561e2243ef0384bce29efdffcc9d24d8f1eef572b0c76512a328",
   "scripts/bootstrap-broker.py": "dff99bb5f61bed3480b12c615fbb8d1d0aeb67f18a057f4179229414282c3d1f",
   "scripts/bootstrap-services.py": "d8b7f9586b5da863c0903785aa8ab2cdf993603caf92e3121fd573ac6ec7abba",
@@ -129,5 +129,5 @@
   "scripts/download-broker.py": "4c2b0a9a248c9bd7cb3ec82e677fb7a80c1669be0ab255bb72e707bdbc4e2252",
   "scripts/run-local.py": "29de5e6a190fff6f4944ce395458c4f5ca79d0b935a96bfa7a0e846de6ae5947",
   "start-demo.cmd": "5ce77e455ddcb5d1dff13d116e0c5fc897a6cbe41bba3893c77591529bbd9d21",
-  "THIRD_PARTY.md": "b7be60e24b7917bb0bb38ef950065a49f89ac062729d261dae9921ee1ad984bb"
+  "THIRD_PARTY.md": "ecc0248848a677299e8cf4edd888e2b0c3eb4e23f7f18607f6e4519b2a57e823"
 }

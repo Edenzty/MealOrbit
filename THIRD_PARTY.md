@@ -8,7 +8,7 @@ order-service 为新增独立 Java 应用。v0.2 用 H2 验证订单可靠性，
 
 依赖通过 Maven 获取：Spring Boot/Security/Data Redis、MySQL Connector/J、H2、Apache POI、JUnit，遵守各自许可。MySQL Community 和 Microsoft Garnet 位于本机 .tools，未随源码包重新发布。Garnet 为 Redis 协议兼容服务，不称为原生 Redis。Google Java Format 从 Google 官方 GitHub 发布页获取，用于格式整理。
 
-项目由 Codex 辅助开发，用户需验收和掌握后准确描述参与。发布内容保留原作者署名、MIT 许可副本、补丁和新增实现边界。
+项目由 Codex 辅助开发。仓库保留上游作者署名、MIT 许可副本和取消流程补丁。
 
 ## external-v1 外部组件
 

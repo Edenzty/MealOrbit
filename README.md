@@ -21,14 +21,14 @@ Java 17 / Spring Boot 3.3.13 / MySQL / Spring Security / Redis 协议缓存 / We
 
 演示密码统一为 **TakeawayDemo!2026**。密码只在浏览器内存中使用，刷新后重新登录。所有地址和交易均为本地演示数据。
 
-当前 v0.3 使用独立 MySQL 数据库；旧 8792 地址仍为 v0.2，H2 数据保留。当前完整应用为 **8793**。InsightAgent 继续独立运行，没有 Agent 或付费模型请求参与外卖下单。
+当前 v0.3 使用独立 MySQL 数据库，演示端口为 **8793**。旧版 v0.2 使用 H2 数据库，端口为 8792。
 
 ## 已实现
 
 | 模块 | 能力 |
 |---|---|
 | 顾客点餐 | 分类、菜品、套餐、可售量、按门店保存的购物车、地址簿、默认地址、备注、配送费与起送价 |
-| 交易闭环 | 服务端核价、结算与清空餐袋同事务、模拟支付、接单制作、配送、收货、未付款取消、拒单模拟退款 |
+| 交易流程 | 服务端核价、结算与清空餐袋同事务、模拟支付、接单制作、配送、收货、未付款取消、拒单模拟退款 |
 | 历史订单 | 分页、地址与商品快照、按当前价格再来一单、催单去重与间隔限制 |
 | 商家管理 | 分类启停、菜品价格/上下架、套餐组成、补货与报损、员工角色与启停、门店营业状态 |
 | 运营 | 营业趋势、销量 Top10、收款/退款/净额、POI XLSX 导出、管理操作审计 |
@@ -58,13 +58,13 @@ java -Duser.timezone=UTC -jar target/order-service-0.3.0.jar --server.port=8794�
 
 MySQL 使用 mysql profile，配置 TAKEAWAY_DB_URL、TAKEAWAY_DB_USER、TAKEAWAY_DB_PASSWORD 和 Spring Redis 连接参数。本机 MySQL 为 127.0.0.1:13316，缓存为 127.0.0.1:6388。凭据、数据和日志位于被忽略的 .runtime，请勿上传。takeaway_v3_review 是演示库，takeaway_v3_test 是专用测试库。
 
-当前验证：**默认测试共 57 项通过，MySQL＋Redis 协议缓存共 16 项、真实 RabbitMQ 专项 6 项通过**；其中 MySQL 组含 15 项业务跨库重跑和 1 项缓存专项，不能把三组数量相加宣传为独立业务场景。
+默认测试通过 57 项，MySQL 和 Redis 协议缓存测试通过 16 项，RabbitMQ 测试通过 6 项。MySQL 组在 MySQL 上重跑了 15 项业务测试，另有 1 项缓存测试。
 
 ## 阅读与验收
 
 - [完整验收步骤](docs/ACCEPTANCE.md)
 - [与苍穹外卖的功能对照](docs/FEATURE_MATRIX.md)
-- [代码地图与面试讲解](docs/PROJECT_MAP.md)
+- [代码导览](docs/PROJECT_MAP.md)
 - [验证记录](docs/VERIFICATION.md)
 
 ## 开源来源与实际新增
@@ -74,15 +74,15 @@ MySQL 使用 mysql profile，配置 TAKEAWAY_DB_URL、TAKEAWAY_DB_USER、TAKEAWA
 1. **原仓库取消流程补丁**：加锁后复核状态和归属，检查删除影响行数。原订单模块新增 5 个 Mockito 测试通过，原模块及依赖 38 个模块编译通过。
 2. **新增独立 Java 应用**：order-service 的顾客与商家流程、运营页面、可靠性实现和自有 MySQL/H2 表结构。
 
-不能把原 yshop 的全量业务算作新增，也不把新增应用的 MySQL 验证当作原系统全套联调。补丁在 patches/yshop-cancellation.patch，出处见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+[取消流程补丁](patches/yshop-cancellation.patch)以固定版本的 yshop 为基线。MySQL 测试覆盖新建的 `order-service`，来源和验证范围见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 
 项目由 Codex 辅助开发。源码包含应用、测试、生成图片、验收报告与上游取消流程补丁；本机数据、便携工具、支付密钥和运行日志不随源码发布。
 
 [2026-12-02 发布前复核](docs/release/RELEASE_CHECK.md)记录品牌更新后的 10 项隔离 HTTP 验收，以及历史外部平台验收的范围。
 
-## 简历与来源核查
+## 验证范围与来源
 
-[本轮项目核查](docs/AUDIT_20261201.md)记录完成度、已知开源来源、应用层贡献、补充测试与尚未验收的部分。
+[2026-12-01 验证记录](docs/AUDIT_20261201.md)包含 WebSocket 权限测试与上游代码比对。
 
 ## 外部组件与支付沙箱
 
